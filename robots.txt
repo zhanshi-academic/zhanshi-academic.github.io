@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://zhanshi-academic.github.io/sitemap.xml
+Sitemap: https://zhanshi-academic.github.io/sitemap.txt
